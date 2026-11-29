@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 28 Nov 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 55.9, up 1.1. CONCERNED. Nov 29 official print</title>
+    <link>https://phillypanic.com/prints/2026-11-29.html</link>
+    <guid isPermaLink="false">ppi:2026-11-29 05:00 ET</guid>
+    <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+    <description>The short-handed Sixers lost 131-93 in Houston; the Flyers fell 2-1 to the Islanders with Matvei Michkov ill and Owen Tippett out.</description>
+  </item>
   <item>
     <title>PPI 54.8, down 0.8. CONCERNED. Nov 28 official print</title>
     <link>https://phillypanic.com/prints/2026-11-28.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-10-31 05:00 ET</guid>
     <pubDate>Sat, 31 Oct 2026 09:00:00 GMT</pubDate>
     <description>The Sixers beat the champion Knicks 98-93 without Jaylen Brown, while Barkley and several Eagles defenders were cleared and two Flyers scorers returned to practice.</description>
-  </item>
-  <item>
-    <title>PPI 72.9, up 0.3. HIGH ANXIETY. Oct 30 official print</title>
-    <link>https://phillypanic.com/prints/2026-10-30.html</link>
-    <guid isPermaLink="false">ppi:2026-10-30 05:00 ET</guid>
-    <pubDate>Fri, 30 Oct 2026 09:00:00 GMT</pubDate>
-    <description>Jaylen Brown is questionable for tonight’s NBA Cup opener with left knee soreness while the Eagles’ six DNPs remained out of Thursday practice.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
