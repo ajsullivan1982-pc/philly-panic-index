@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 29 Nov 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 56.0, up 0.1. CONCERNED. Nov 30 official print</title>
+    <link>https://phillypanic.com/prints/2026-11-30.html</link>
+    <guid isPermaLink="false">ppi:2026-11-30 05:00 ET</guid>
+    <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
+    <description>Edmundo Sosa reportedly agreed to a two-year deal with Minnesota, leaving the Phillies without an established utility infielder; Matvei Michkov and Owen Tippett are game-time decisions in Toronto.</description>
+  </item>
   <item>
     <title>PPI 55.9, up 1.1. CONCERNED. Nov 29 official print</title>
     <link>https://phillypanic.com/prints/2026-11-29.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-01 05:00 ET</guid>
     <pubDate>Sun, 01 Nov 2026 10:00:00 GMT</pubDate>
     <description>The shorthanded Sixers improved to 6-1 behind Tyrese Maxey’s 38 points, while Konecny and Tippett moved closer to returning for the Flyers.</description>
-  </item>
-  <item>
-    <title>PPI 71.9, down 1.0. HIGH ANXIETY. Oct 31 official print</title>
-    <link>https://phillypanic.com/prints/2026-10-31.html</link>
-    <guid isPermaLink="false">ppi:2026-10-31 05:00 ET</guid>
-    <pubDate>Sat, 31 Oct 2026 09:00:00 GMT</pubDate>
-    <description>The Sixers beat the champion Knicks 98-93 without Jaylen Brown, while Barkley and several Eagles defenders were cleared and two Flyers scorers returned to practice.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>

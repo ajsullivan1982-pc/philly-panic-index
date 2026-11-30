@@ -2,17 +2,17 @@
 
 > A daily index, on a scale of 0 to 100, of fan panic surrounding Philadelphia's four major professional teams: the Eagles (NFL), Phillies (MLB), Sixers (76ers, NBA) and Flyers (NHL). A new "official print" is published most mornings at 5:00 AM ET. The tone is satirical but the arithmetic is real and documented. It measures panic, not team quality, and it is not a forecast, a win probability or betting advice. Not affiliated with any team or league.
 
-## Latest official print: Nov 29, 2026, 5:00 AM ET
+## Latest official print: Nov 30, 2026, 5:00 AM ET
 
-- Citywide PPI: 55.9, up 1.1 from the prior print
+- Citywide PPI: 56.0, up 0.1 from the prior print
 - Market status: CONCERNED
 - Eagles (NFL): 70.6, unchanged; city weight 50.0%
-- Phillies (MLB): 58.4, unchanged; city weight 10.0%
-- Sixers (NBA): 19.6, up 3.8; city weight 25.0%
-- Flyers (NHL): 66.0, up 1.6; city weight 15.0%
-- Primary panic driver: The short-handed Sixers lost 131-93 in Houston; the Flyers fell 2-1 to the Islanders with Matvei Michkov ill and Owen Tippett out.
-- Page for this print: https://phillypanic.com/prints/2026-11-29.html
-- Official prints on record: 91, from Aug 31, 2026 to Nov 29, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
+- Phillies (MLB): 59.4, up 1.0; city weight 10.0%
+- Sixers (NBA): 19.6, unchanged; city weight 25.0%
+- Flyers (NHL): 65.7, down 0.3; city weight 15.0%
+- Primary panic driver: Edmundo Sosa reportedly agreed to a two-year deal with Minnesota, leaving the Phillies without an established utility infielder; Matvei Michkov and Owen Tippett are game-time decisions in Toronto.
+- Page for this print: https://phillypanic.com/prints/2026-11-30.html
+- Official prints on record: 92, from Aug 31, 2026 to Nov 30, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
 
 ## How it is calculated (PPI Algorithm v1.2)
 
