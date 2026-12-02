@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 01 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 55.4, down 0.7. CONCERNED. Dec 2 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-02.html</link>
+    <guid isPermaLink="false">ppi:2026-12-02 05:00 ET</guid>
+    <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Sixers improved to 17-5 with a 103-97 comeback win over Memphis, remaining 13-0 in clutch games.</description>
+  </item>
   <item>
     <title>PPI 56.1, up 0.1. CONCERNED. Dec 1 official print</title>
     <link>https://phillypanic.com/prints/2026-12-01.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-03 05:00 ET</guid>
     <pubDate>Tue, 03 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Sixers improved to 7-1 with a balanced 126-107 win and Embiid's return, while Phillies roster anxiety rose slightly after Bohm reached free agency without a qualifying offer.</description>
-  </item>
-  <item>
-    <title>PPI 70.8, down 0.3. HIGH ANXIETY. Nov 2 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-02.html</link>
-    <guid isPermaLink="false">ppi:2026-11-02 05:00 ET</guid>
-    <pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Eagles lost their sixth straight and fell to last place after surrendering 27 unanswered, while the Flyers’ six-goal win and Konecny’s two-point return supplied partial relief.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
