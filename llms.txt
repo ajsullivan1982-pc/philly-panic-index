@@ -2,17 +2,17 @@
 
 > A daily index, on a scale of 0 to 100, of fan panic surrounding Philadelphia's four major professional teams: the Eagles (NFL), Phillies (MLB), Sixers (76ers, NBA) and Flyers (NHL). A new "official print" is published most mornings at 5:00 AM ET. The tone is satirical but the arithmetic is real and documented. It measures panic, not team quality, and it is not a forecast, a win probability or betting advice. Not affiliated with any team or league.
 
-## Latest official print: Dec 2, 2026, 5:00 AM ET
+## Latest official print: Dec 3, 2026, 5:00 AM ET
 
-- Citywide PPI: 55.4, down 0.7 from the prior print
+- Citywide PPI: 55.0, down 0.4 from the prior print
 - Market status: CONCERNED
 - Eagles (NFL): 70.6, unchanged; city weight 50.0%
-- Phillies (MLB): 57.3, down 2.1; city weight 10.0%
-- Sixers (NBA): 18.0, down 1.6; city weight 25.0%
+- Phillies (MLB): 57.3, unchanged; city weight 10.0%
+- Sixers (NBA): 16.4, down 1.6; city weight 25.0%
 - Flyers (NHL): 66.1, unchanged; city weight 15.0%
-- Primary panic driver: The Sixers improved to 17-5 with a 103-97 comeback win over Memphis, remaining 13-0 in clutch games.
-- Page for this print: https://phillypanic.com/prints/2026-12-02.html
-- Official prints on record: 94, from Aug 31, 2026 to Dec 2, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
+- Primary panic driver: The short-handed Sixers improved to 18-5 with a 119-103 win over Denver behind 26 points each from Tyrese Maxey and VJ Edgecombe.
+- Page for this print: https://phillypanic.com/prints/2026-12-03.html
+- Official prints on record: 95, from Aug 31, 2026 to Dec 3, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
 
 ## How it is calculated (PPI Algorithm v1.2)
 
