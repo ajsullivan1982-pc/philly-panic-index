@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 03 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 55.8, up 0.8. CONCERNED. Dec 4 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-04.html</link>
+    <guid isPermaLink="false">ppi:2026-12-04 05:00 ET</guid>
+    <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Flyers lost 3-2 to the Islanders for their third straight defeat and fourth loss in five games.</description>
+  </item>
   <item>
     <title>PPI 55.0, down 0.4. CONCERNED. Dec 3 official print</title>
     <link>https://phillypanic.com/prints/2026-12-03.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-05 05:00 ET</guid>
     <pubDate>Thu, 05 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Sixers improved to 8-1 and avenged their only loss with a 112-106 win, while the Eagles' switch to Joe Milton and seven DNPs kept football panic at the maximum.</description>
-  </item>
-  <item>
-    <title>PPI 70.4, up 0.2. HIGH ANXIETY. Nov 4 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-04.html</link>
-    <guid isPermaLink="false">ppi:2026-11-04 05:00 ET</guid>
-    <pubDate>Wed, 04 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Flyers fell 4-2 after another poor start and slipped to 4-9-4, partially offset by Embiid coming off the Sixers' injury report ahead of Detroit.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
