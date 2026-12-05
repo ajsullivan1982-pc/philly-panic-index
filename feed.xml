@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 04 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 56.0, up 0.2. CONCERNED. Dec 5 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-05.html</link>
+    <guid isPermaLink="false">ppi:2026-12-05 05:00 ET</guid>
+    <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Sixers lost 107-98 to Atlanta after leading by 13 and were eliminated from the NBA Cup.</description>
+  </item>
   <item>
     <title>PPI 55.8, up 0.8. CONCERNED. Dec 4 official print</title>
     <link>https://phillypanic.com/prints/2026-12-04.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-06 05:00 ET</guid>
     <pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Flyers blew a 2-1 third-period lead, lost 3-2 to the Rangers and fell to 4-10-4, with five losses in six games.</description>
-  </item>
-  <item>
-    <title>PPI 70.0, down 0.4. HIGH ANXIETY. Nov 5 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-05.html</link>
-    <guid isPermaLink="false">ppi:2026-11-05 05:00 ET</guid>
-    <pubDate>Thu, 05 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Sixers improved to 8-1 and avenged their only loss with a 112-106 win, while the Eagles' switch to Joe Milton and seven DNPs kept football panic at the maximum.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
