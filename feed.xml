@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 06 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 60.0, up 3.4. CONCERNED. Dec 7 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-07.html</link>
+    <guid isPermaLink="false">ppi:2026-12-07 05:00 ET</guid>
+    <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Eagles blew a 15-point lead and lost 39-38 to Arizona, falling to 4-8 with their playoff hopes nearly extinguished.</description>
+  </item>
   <item>
     <title>PPI 56.6, up 0.6. CONCERNED. Dec 6 official print</title>
     <link>https://phillypanic.com/prints/2026-12-06.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-08 05:00 ET</guid>
     <pubDate>Sun, 08 Nov 2026 10:00:00 GMT</pubDate>
     <description>No new event changed a component score; the Eagles remain at maximum entering Joe Milton's first NFL start during a six-game losing streak.</description>
-  </item>
-  <item>
-    <title>PPI 71.9, up 1.5. HIGH ANXIETY. Nov 7 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-07.html</link>
-    <guid isPermaLink="false">ppi:2026-11-07 05:00 ET</guid>
-    <pubDate>Sat, 07 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Sixers were routed 119-95 in Cleveland, fell to 8-2 and 1-1 in NBA Cup play, and got 14 combined points from Joel Embiid and LeBron James.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
