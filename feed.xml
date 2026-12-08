@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 07 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 60.2, up 0.2. CONCERNED. Dec 8 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-08.html</link>
+    <guid isPermaLink="false">ppi:2026-12-08 05:00 ET</guid>
+    <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
+    <description>Dan Vladar is expected to miss two to four weeks, extending the Flyers’ goaltending risk during a four-game losing streak.</description>
+  </item>
   <item>
     <title>PPI 60.0, up 3.4. CONCERNED. Dec 7 official print</title>
     <link>https://phillypanic.com/prints/2026-12-07.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-09 05:00 ET</guid>
     <pubDate>Mon, 09 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Eagles' offense remained broken in a seventh straight loss; the city reading still eased because the 9-2 Sixers rebounded, partly offset by another Flyers late collapse.</description>
-  </item>
-  <item>
-    <title>PPI 71.9, unchanged. HIGH ANXIETY. Nov 8 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-08.html</link>
-    <guid isPermaLink="false">ppi:2026-11-08 05:00 ET</guid>
-    <pubDate>Sun, 08 Nov 2026 10:00:00 GMT</pubDate>
-    <description>No new event changed a component score; the Eagles remain at maximum entering Joe Milton's first NFL start during a six-game losing streak.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
