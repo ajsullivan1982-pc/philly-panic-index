@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 08 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 61.6, up 1.4. CONCERNED. Dec 9 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-09.html</link>
+    <guid isPermaLink="false">ppi:2026-12-09 05:00 ET</guid>
+    <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
+    <description>Jalen Hurts sought legal counsel while the NFL-NFLPA review of the Eagles’ handling of his blood-clot diagnosis continues.</description>
+  </item>
   <item>
     <title>PPI 60.2, up 0.2. CONCERNED. Dec 8 official print</title>
     <link>https://phillypanic.com/prints/2026-12-08.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-10 05:00 ET</guid>
     <pubDate>Tue, 10 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Eagles began shifting from acute panic toward acceptance by trading Jordan Davis for future premium picks; the Flyers’ 3-1 win supplied additional relief.</description>
-  </item>
-  <item>
-    <title>PPI 71.5, down 0.4. HIGH ANXIETY. Nov 9 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-09.html</link>
-    <guid isPermaLink="false">ppi:2026-11-09 05:00 ET</guid>
-    <pubDate>Mon, 09 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Eagles' offense remained broken in a seventh straight loss; the city reading still eased because the 9-2 Sixers rebounded, partly offset by another Flyers late collapse.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
