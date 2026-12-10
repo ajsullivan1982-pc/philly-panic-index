@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 09 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 61.7, up 0.1. CONCERNED. Dec 10 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-10.html</link>
+    <guid isPermaLink="false">ppi:2026-12-10 05:00 ET</guid>
+    <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+    <description>Six Eagles were listed as nonparticipants on Wednesday’s estimated injury report, including three cornerbacks and Jeremiah Trotter Jr.</description>
+  </item>
   <item>
     <title>PPI 61.6, up 1.4. CONCERNED. Dec 9 official print</title>
     <link>https://phillypanic.com/prints/2026-12-09.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-11 05:00 ET</guid>
     <pubDate>Wed, 11 Nov 2026 10:00:00 GMT</pubDate>
     <description>Boston routed the Sixers 123-101 with the principal lineup available; the Eagles’ deadline ended without a broader fire sale.</description>
-  </item>
-  <item>
-    <title>PPI 67.2, down 4.3. HIGH ANXIETY. Nov 10 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-10.html</link>
-    <guid isPermaLink="false">ppi:2026-11-10 05:00 ET</guid>
-    <pubDate>Tue, 10 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Eagles began shifting from acute panic toward acceptance by trading Jordan Davis for future premium picks; the Flyers’ 3-1 win supplied additional relief.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
