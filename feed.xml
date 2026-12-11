@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 10 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 63.4, up 1.7. CONCERNED. Dec 11 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-11.html</link>
+    <guid isPermaLink="false">ppi:2026-12-11 05:00 ET</guid>
+    <pubDate>Fri, 11 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Sixers were routed 110-93 at home by a Pistons team missing Cade Cunningham and Jalen Duren.</description>
+  </item>
   <item>
     <title>PPI 61.7, up 0.1. CONCERNED. Dec 10 official print</title>
     <link>https://phillypanic.com/prints/2026-12-10.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-12 05:00 ET</guid>
     <pubDate>Thu, 12 Nov 2026 10:00:00 GMT</pubDate>
     <description>Questionable designations for Joel Embiid and LeBron James raised Sixers availability risk; disputed Matvei Michkov trade reporting raised Flyers roster anxiety despite a strong overtime effort in Edmonton.</description>
-  </item>
-  <item>
-    <title>PPI 69.4, up 2.2. HIGH ANXIETY. Nov 11 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-11.html</link>
-    <guid isPermaLink="false">ppi:2026-11-11 05:00 ET</guid>
-    <pubDate>Wed, 11 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Boston routed the Sixers 123-101 with the principal lineup available; the Eagles’ deadline ended without a broader fire sale.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>

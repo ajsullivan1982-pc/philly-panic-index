@@ -2,17 +2,17 @@
 
 > A daily index, on a scale of 0 to 100, of fan panic surrounding Philadelphia's four major professional teams: the Eagles (NFL), Phillies (MLB), Sixers (76ers, NBA) and Flyers (NHL). A new "official print" is published most mornings at 5:00 AM ET. The tone is satirical but the arithmetic is real and documented. It measures panic, not team quality, and it is not a forecast, a win probability or betting advice. Not affiliated with any team or league.
 
-## Latest official print: Dec 10, 2026, 5:00 AM ET
+## Latest official print: Dec 11, 2026, 5:00 AM ET
 
-- Citywide PPI: 61.7, up 0.1 from the prior print
+- Citywide PPI: 63.4, up 1.7 from the prior print
 - Market status: CONCERNED
-- Eagles (NFL): 78.0, up 0.3; city weight 50.0%
+- Eagles (NFL): 78.2, up 0.2; city weight 50.0%
 - Phillies (MLB): 57.3, unchanged; city weight 10.0%
-- Sixers (NBA): 21.1, down 0.3; city weight 25.0%
-- Flyers (NHL): 78.0, up 0.4; city weight 15.0%
-- Primary panic driver: Six Eagles were listed as nonparticipants on Wednesday’s estimated injury report, including three cornerbacks and Jeremiah Trotter Jr.
-- Page for this print: https://phillypanic.com/prints/2026-12-10.html
-- Official prints on record: 102, from Aug 31, 2026 to Dec 10, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
+- Sixers (NBA): 27.1, up 6.0; city weight 25.0%
+- Flyers (NHL): 78.4, up 0.4; city weight 15.0%
+- Primary panic driver: The Sixers were routed 110-93 at home by a Pistons team missing Cade Cunningham and Jalen Duren.
+- Page for this print: https://phillypanic.com/prints/2026-12-11.html
+- Official prints on record: 103, from Aug 31, 2026 to Dec 11, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
 
 ## How it is calculated (PPI Algorithm v1.2)
 
