@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 11 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 62.7, down 0.7. CONCERNED. Dec 12 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-12.html</link>
+    <guid isPermaLink="false">ppi:2026-12-12 05:00 ET</guid>
+    <pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate>
+    <description>Tyson Foerster scored a natural hat trick and Joseph Woll made 33 saves as the Flyers beat Calgary 4-0 to end a five-game losing streak.</description>
+  </item>
   <item>
     <title>PPI 63.4, up 1.7. CONCERNED. Dec 11 official print</title>
     <link>https://phillypanic.com/prints/2026-12-11.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-13 05:00 ET</guid>
     <pubDate>Fri, 13 Nov 2026 10:00:00 GMT</pubDate>
     <description>Sixers rallied from 17 down to beat Toronto 123-112, restoring some confidence as Embiid returned and finished the game; the Eagles' bye-week collapse remains the dominant citywide risk.</description>
-  </item>
-  <item>
-    <title>PPI 69.9, up 0.5. HIGH ANXIETY. Nov 12 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-12.html</link>
-    <guid isPermaLink="false">ppi:2026-11-12 05:00 ET</guid>
-    <pubDate>Thu, 12 Nov 2026 10:00:00 GMT</pubDate>
-    <description>Questionable designations for Joel Embiid and LeBron James raised Sixers availability risk; disputed Matvei Michkov trade reporting raised Flyers roster anxiety despite a strong overtime effort in Edmonton.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
