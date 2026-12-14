@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 13 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 68.3, up 3.6. HIGH ANXIETY. Dec 14 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-14.html</link>
+    <guid isPermaLink="false">ppi:2026-12-14 05:00 ET</guid>
+    <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Eagles were shut out 27-0 at home by Indianapolis, clinching their first losing season since 2020; they remain mathematically alive after the Giants lost.</description>
+  </item>
   <item>
     <title>PPI 64.7, up 2.0. CONCERNED. Dec 13 official print</title>
     <link>https://phillypanic.com/prints/2026-12-13.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-15 05:00 ET</guid>
     <pubDate>Sun, 15 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Flyers rallied from 2-0 down to beat Columbus 4-3 and finish their road trip 2-1-2; Joel Embiid is out against Indiana.</description>
-  </item>
-  <item>
-    <title>PPI 66.3, down 2.3. HIGH ANXIETY. Nov 14 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-14.html</link>
-    <guid isPermaLink="false">ppi:2026-11-14 05:00 ET</guid>
-    <pubDate>Sat, 14 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Eagles waived Hollywood Brown and Fred Johnson, leaving four open roster spots and reinforcing the shift from competitive panic to lost-season evaluation.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
