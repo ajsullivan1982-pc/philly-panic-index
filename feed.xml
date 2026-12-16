@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 15 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 71.1, up 0.2. HIGH ANXIETY. Dec 16 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-16.html</link>
+    <guid isPermaLink="false">ppi:2026-12-16 05:00 ET</guid>
+    <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Eagles placed Jalyx Hunt and Jonathan Greenard on injured reserve, ending both edge rushers' seasons.</description>
+  </item>
   <item>
     <title>PPI 70.9, up 2.6. HIGH ANXIETY. Dec 15 official print</title>
     <link>https://phillypanic.com/prints/2026-12-15.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-17 05:00 ET</guid>
     <pubDate>Tue, 17 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Sixers beat Brooklyn 135-123 to improve to 12-3, their best 15-game start since 2000-01; Joel Embiid scored a season-high 37.</description>
-  </item>
-  <item>
-    <title>PPI 65.3, down 0.1. HIGH ANXIETY. Nov 16 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-16.html</link>
-    <guid isPermaLink="false">ppi:2026-11-16 05:00 ET</guid>
-    <pubDate>Mon, 16 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Sixers beat Indiana 131-124 to improve to 11-3; the Flyers fell 5-2 to Edmonton after allowing two first-period power-play goals.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
