@@ -2,17 +2,17 @@
 
 > A daily index, on a scale of 0 to 100, of fan panic surrounding Philadelphia's four major professional teams: the Eagles (NFL), Phillies (MLB), Sixers (76ers, NBA) and Flyers (NHL). A new "official print" is published most mornings at 5:00 AM ET. The tone is satirical but the arithmetic is real and documented. It measures panic, not team quality, and it is not a forecast, a win probability or betting advice. Not affiliated with any team or league.
 
-## Latest official print: Dec 17, 2026, 5:00 AM ET
+## Latest official print: Dec 18, 2026, 5:00 AM ET
 
-- Citywide PPI: 69.6, down 1.5 from the prior print
+- Citywide PPI: 67.8, down 1.8 from the prior print
 - Market status: HIGH ANXIETY
-- Eagles (NFL): 86.1, down 0.7; city weight 50.0%
+- Eagles (NFL): 85.4, down 0.7; city weight 50.0%
 - Phillies (MLB): 57.3, unchanged; city weight 10.0%
-- Sixers (NBA): 44.8, down 0.6; city weight 25.0%
-- Flyers (NHL): 64.1, down 6.5; city weight 15.0%
-- Primary panic driver: The Flyers beat the Rangers 4-2 for their third straight win, and Porter Martone returned with an assist.
-- Page for this print: https://phillypanic.com/prints/2026-12-17.html
-- Official prints on record: 109, from Aug 31, 2026 to Dec 17, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
+- Sixers (NBA): 39.0, down 5.8; city weight 25.0%
+- Flyers (NHL): 64.1, unchanged; city weight 15.0%
+- Primary panic driver: The Sixers beat Dallas 111-108 to end a four-game losing streak, with Jaylen Brown and Dean Wade returning after eight-game absences.
+- Page for this print: https://phillypanic.com/prints/2026-12-18.html
+- Official prints on record: 110, from Aug 31, 2026 to Dec 18, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
 
 ## How it is calculated (v1.2)
 
