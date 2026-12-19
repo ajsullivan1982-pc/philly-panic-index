@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 18 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 67.0, down 0.8. HIGH ANXIETY. Dec 19 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-19.html</link>
+    <guid isPermaLink="false">ppi:2026-12-19 05:00 ET</guid>
+    <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Flyers beat Detroit 5-2 for their fourth straight win, led by three-point nights from Denver Barkey and Cole Knuble.</description>
+  </item>
   <item>
     <title>PPI 67.8, down 1.8. HIGH ANXIETY. Dec 18 official print</title>
     <link>https://phillypanic.com/prints/2026-12-18.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-20 05:00 ET</guid>
     <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Flyers erased a 5-2 third-period deficit to beat Ottawa 6-5 in overtime, their fourth win in six games.</description>
-  </item>
-  <item>
-    <title>PPI 63.5, down 0.5. CONCERNED. Nov 19 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-19.html</link>
-    <guid isPermaLink="false">ppi:2026-11-19 05:00 ET</guid>
-    <pubDate>Thu, 19 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Sixers rallied from 17 down to beat Orlando 121-116 and improve to 13-3; DeVonta Smith and Dontayvion Wicks returned to Eagles practice.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
