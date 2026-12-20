@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 19 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 68.4, up 1.4. HIGH ANXIETY. Dec 20 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-20.html</link>
+    <guid isPermaLink="false">ppi:2026-12-20 05:00 ET</guid>
+    <pubDate>Sun, 20 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Eagles lost 25-17 to Seattle and were eliminated from playoff contention; Joe Milton and Saquon Barkley left injured.</description>
+  </item>
   <item>
     <title>PPI 67.0, down 0.8. HIGH ANXIETY. Dec 19 official print</title>
     <link>https://phillypanic.com/prints/2026-12-19.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-21 05:00 ET</guid>
     <pubDate>Sat, 21 Nov 2026 10:00:00 GMT</pubDate>
     <description>Eagles ruled Zack Baun and Dontayvion Wicks out; Sixers forward Dominick Barlow was upgraded to probable.</description>
-  </item>
-  <item>
-    <title>PPI 62.9, down 0.6. CONCERNED. Nov 20 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-20.html</link>
-    <guid isPermaLink="false">ppi:2026-11-20 05:00 ET</guid>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Flyers erased a 5-2 third-period deficit to beat Ottawa 6-5 in overtime, their fourth win in six games.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
