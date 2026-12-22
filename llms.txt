@@ -2,19 +2,19 @@
 
 > A daily index, on a scale of 0 to 100, of fan panic surrounding Philadelphia's four major professional teams: the Eagles (NFL), Phillies (MLB), Sixers (76ers, NBA) and Flyers (NHL). A new "official print" is published most mornings at 5:00 AM ET. The tone is satirical but the arithmetic is real and documented. It measures panic, not team quality, and it is not a forecast, a win probability or betting advice. Not affiliated with any team or league.
 
-## Latest official print: Dec 21, 2026, 5:00 AM ET
+## Latest official print: Dec 22, 2026, 5:00 AM ET
 
-- Citywide PPI: 66.6, down 1.8 from the prior print
+- Citywide PPI: 68.4, up 1.8 from the prior print
 - Market status: HIGH ANXIETY
-- Eagles (NFL): 84.6, down 3.7; city weight 50.0%
+- Eagles (NFL): 84.6, unchanged; city weight 50.0%
 - Phillies (MLB): 57.3, unchanged; city weight 10.0%
-- Sixers (NBA): 42.5, up 3.5; city weight 25.0%
-- Flyers (NHL): 53.2, down 5.5; city weight 15.0%
-- Primary panic driver: The Flyers won their fifth straight; Joel Embiid was diagnosed with a left ankle sprain and bone bruise.
-- Page for this print: https://phillypanic.com/prints/2026-12-21.html
-- Official prints on record: 113, from Aug 31, 2026 to Dec 21, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
+- Sixers (NBA): 47.7, up 5.2; city weight 25.0%
+- Flyers (NHL): 56.0, up 2.8; city weight 15.0%
+- Primary panic driver: The Sixers lost 107-96 to Charlotte for their fifth defeat in six games; the Flyers blew a 3-1 third-period lead and lost 4-3 in overtime.
+- Page for this print: https://phillypanic.com/prints/2026-12-22.html
+- Official prints on record: 114, from Aug 31, 2026 to Dec 22, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
 
-## How it is calculated (PPI Algorithm v1.2)
+## How it is calculated (Methodology v1.2)
 
 - Each team panic score is a weighted sum of six components, each scored 0 to 100: Performance 30%, Expectations vs Reality 20%, Stakes 15%, Injuries & Roster News 15%, Fan & Media Sentiment 10%, Historical Trauma 10%.
 - The citywide reading is the sum of each team score times its city weight. The weights total 100% and follow the sports calendar.
