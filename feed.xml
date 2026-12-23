@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 22 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 67.8, down 0.6. HIGH ANXIETY. Dec 23 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-23.html</link>
+    <guid isPermaLink="false">ppi:2026-12-23 05:00 ET</guid>
+    <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Eagles named Tanner McKee to start Thursday; seven players remained estimated nonparticipants Tuesday.</description>
+  </item>
   <item>
     <title>PPI 68.4, up 1.8. HIGH ANXIETY. Dec 22 official print</title>
     <link>https://phillypanic.com/prints/2026-12-22.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-24 05:00 ET</guid>
     <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Sixers lost 128-111 to Portland; the Eagles listed Mitchell, Jones, Ebiketie and Mondon as estimated DNPs.</description>
-  </item>
-  <item>
-    <title>PPI 60.2, down 2.1. CONCERNED. Nov 23 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-23.html</link>
-    <guid isPermaLink="false">ppi:2026-11-23 05:00 ET</guid>
-    <pubDate>Mon, 23 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Eagles beat Pittsburgh 19-16 to end a seven-game losing streak; Saquon Barkley left with an upper-body injury.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
