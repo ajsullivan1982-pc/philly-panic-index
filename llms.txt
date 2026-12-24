@@ -2,17 +2,17 @@
 
 > A daily index, on a scale of 0 to 100, of fan panic surrounding Philadelphia's four major professional teams: the Eagles (NFL), Phillies (MLB), Sixers (76ers, NBA) and Flyers (NHL). A new "official print" is published most mornings at 5:00 AM ET. The tone is satirical but the arithmetic is real and documented. It measures panic, not team quality, and it is not a forecast, a win probability or betting advice. Not affiliated with any team or league.
 
-## Latest official print: Dec 23, 2026, 5:00 AM ET
+## Latest official print: Dec 24, 2026, 5:00 AM ET
 
-- Citywide PPI: 67.8, down 0.6 from the prior print
+- Citywide PPI: 69.0, up 1.2 from the prior print
 - Market status: HIGH ANXIETY
-- Eagles (NFL): 83.4, down 1.2; city weight 50.0%
+- Eagles (NFL): 82.2, down 1.2; city weight 50.0%
 - Phillies (MLB): 57.3, unchanged; city weight 10.0%
-- Sixers (NBA): 47.7, unchanged; city weight 25.0%
+- Sixers (NBA): 54.9, up 7.2; city weight 25.0%
 - Flyers (NHL): 56.0, unchanged; city weight 15.0%
-- Primary panic driver: The Eagles named Tanner McKee to start Thursday; seven players remained estimated nonparticipants Tuesday.
-- Page for this print: https://phillypanic.com/prints/2026-12-23.html
-- Official prints on record: 115, from Aug 31, 2026 to Dec 23, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
+- Primary panic driver: The Sixers lost 124-97 to Houston, their sixth defeat in seven games.
+- Page for this print: https://phillypanic.com/prints/2026-12-24.html
+- Official prints on record: 116, from Aug 31, 2026 to Dec 24, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
 
 ## How it is calculated (Methodology v1.2)
 
