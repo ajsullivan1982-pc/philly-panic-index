@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 25 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 67.3, down 1.0. HIGH ANXIETY. Dec 26 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-26.html</link>
+    <guid isPermaLink="false">ppi:2026-12-26 05:00 ET</guid>
+    <pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
+    <description>The Sixers erased a 15-point deficit to beat the Lakers 126-104 on Christmas Day.</description>
+  </item>
   <item>
     <title>PPI 68.3, down 0.7. HIGH ANXIETY. Dec 25 official print</title>
     <link>https://phillypanic.com/prints/2026-12-25.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-27 05:00 ET</guid>
     <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
     <description>The Eagles erased a 21-point deficit to beat Dallas 39-38 on a last-second 59-yard field goal.</description>
-  </item>
-  <item>
-    <title>PPI 61.5, up 0.2. CONCERNED. Nov 26 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-26.html</link>
-    <guid isPermaLink="false">ppi:2026-11-26 05:00 ET</guid>
-    <pubDate>Thu, 26 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Flyers lost 7-3 after conceding four goals in the final 2:48; the Sixers beat Miami 111-104 despite Jaylen Brown's hamstring exit.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
