@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 27 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 67.2, unchanged. HIGH ANXIETY. Dec 28 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-28.html</link>
+    <guid isPermaLink="false">ppi:2026-12-28 05:00 ET</guid>
+    <pubDate>Mon, 28 Dec 2026 10:00:00 GMT</pubDate>
+    <description>Sixers edge Clippers 119-117 as Embiid returns; Flyers lose 3-1 in Chicago.</description>
+  </item>
   <item>
     <title>PPI 67.2, down 0.1. HIGH ANXIETY. Dec 27 official print</title>
     <link>https://phillypanic.com/prints/2026-12-27.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-11-29 05:00 ET</guid>
     <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
     <description>The short-handed Sixers lost 131-93 in Houston; the Flyers fell 2-1 to the Islanders with Matvei Michkov ill and Owen Tippett out.</description>
-  </item>
-  <item>
-    <title>PPI 54.8, down 0.8. CONCERNED. Nov 28 official print</title>
-    <link>https://phillypanic.com/prints/2026-11-28.html</link>
-    <guid isPermaLink="false">ppi:2026-11-28 05:00 ET</guid>
-    <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-    <description>The Sixers clinched their first NBA Cup knockout berth with a 111-87 win; the Flyers beat Vancouver 5-2 while Matvei Michkov sat for violating team rules.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
