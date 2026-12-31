@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 67.8, up 0.6. HIGH ANXIETY. Dec 31 official print</title>
+    <link>https://phillypanic.com/prints/2026-12-31.html</link>
+    <guid isPermaLink="false">ppi:2026-12-31 05:00 ET</guid>
+    <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+    <description>Sixers lose 123-117 at Phoenix; VJ Edgecombe exits with back injury.</description>
+  </item>
   <item>
     <title>PPI 67.2, down 0.1. HIGH ANXIETY. Dec 30 official print</title>
     <link>https://phillypanic.com/prints/2026-12-30.html</link>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">ppi:2026-12-02 05:00 ET</guid>
     <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
     <description>The Sixers improved to 17-5 with a 103-97 comeback win over Memphis, remaining 13-0 in clutch games.</description>
-  </item>
-  <item>
-    <title>PPI 56.1, up 0.1. CONCERNED. Dec 1 official print</title>
-    <link>https://phillypanic.com/prints/2026-12-01.html</link>
-    <guid isPermaLink="false">ppi:2026-12-01 05:00 ET</guid>
-    <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
-    <description>The Flyers lost 3-2 in Toronto despite Matvei Michkov scoring on his return, their third regulation loss in four games.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
