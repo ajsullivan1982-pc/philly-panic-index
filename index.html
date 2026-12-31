@@ -32,6 +32,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=11">
+<!-- report-cta:start -->
+<style>
+.report-cta { display: flex; align-items: center; justify-content: space-between; gap: 10px 24px; margin: 8px 0 14px; padding: 16px 20px; background: var(--green); color: #04140a; }
+.report-cta:hover { text-decoration: none; background: #6bff83; }
+.report-cta .t { display: block; font-family: var(--display); font-size: clamp(30px, 4.6vw, 50px); line-height: 1; text-transform: uppercase; }
+.report-cta .d { display: block; margin-top: 6px; font-size: 14px; font-weight: 500; }
+.report-cta .go { flex: none; background: #04140a; color: var(--green); padding: 12px 18px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+@media (max-width: 640px) { .report-cta { flex-direction: column; align-items: stretch; padding: 14px; } .report-cta .go { text-align: center; } }
+</style>
+<!-- report-cta:end -->
 </head>
 <body>
 
@@ -65,6 +75,13 @@
 
   <div id="banner"></div>
   <noscript><div class="banner">The charts and tables on this page need JavaScript. The figures shown are the latest official print as of the date above. <a href="/prints/">Every official print</a>.</div></noscript>
+
+  <!-- report-cta:start -->
+  <a class="report-cta" href="/research/2026-annual-report.html">
+    <span><span class="t">2026 Annual Report</span><span class="d">Panic more than doubled. In most industries this would be good news.</span></span>
+    <span class="go">READ THE REPORT →</span>
+  </a>
+  <!-- report-cta:end -->
 
   <main>
     <div class="grid g-hero" id="index">
