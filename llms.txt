@@ -2,17 +2,17 @@
 
 > A daily index, on a scale of 0 to 100, of fan panic surrounding Philadelphia's four major professional teams: the Eagles (NFL), Phillies (MLB), Sixers (76ers, NBA) and Flyers (NHL). A new "official print" is published most mornings at 5:00 AM ET. The tone is satirical but the arithmetic is real and documented. It measures panic, not team quality, and it is not a forecast, a win probability or betting advice. Not affiliated with any team or league.
 
-## Latest official print: Dec 31, 2026, 5:00 AM ET
+## Latest official print: Jan 1, 2027, 5:00 AM ET
 
-- Citywide PPI: 67.8, up 0.6 from the prior print
+- Citywide PPI: 67.9, up 0.1 from the prior print
 - Market status: HIGH ANXIETY
 - Eagles (NFL): 80.8, unchanged; city weight 50.0%
 - Phillies (MLB): 57.3, unchanged; city weight 10.0%
-- Sixers (NBA): 49.4, up 2.2; city weight 25.0%
-- Flyers (NHL): 62.0, up 0.4; city weight 15.0%
-- Primary panic driver: Sixers lose 123-117 at Phoenix; VJ Edgecombe exits with back injury.
-- Page for this print: https://phillypanic.com/prints/2026-12-31.html
-- Official prints on record: 123, from Aug 31, 2026 to Dec 31, 2026. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
+- Sixers (NBA): 49.8, up 0.4; city weight 25.0%
+- Flyers (NHL): 62.0, unchanged; city weight 15.0%
+- Primary panic driver: NBA upgrades Devin Booker's foul on VJ Edgecombe to Flagrant 2 after Sixers' loss.
+- Page for this print: https://phillypanic.com/prints/2027-01-01.html
+- Official prints on record: 124, from Aug 31, 2026 to Jan 1, 2027. Range: high 80.8 (Oct 12, 2026), low 29.6 (Sep 2, 2026).
 
 ## How it is calculated (Methodology v1.2)
 
