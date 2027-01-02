@@ -6,7 +6,14 @@
   <description>A daily index of panic surrounding the Eagles, Phillies, Sixers and Flyers. Official prints and research notes.</description>
   <language>en-us</language>
   <atom:link href="https://phillypanic.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 01 Jan 2027 10:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>PPI 67.3, down 0.6. HIGH ANXIETY. Jan 2 official print</title>
+    <link>https://phillypanic.com/prints/2027-01-02.html</link>
+    <guid isPermaLink="false">ppi:2027-01-02 05:00 ET</guid>
+    <pubDate>Sat, 02 Jan 2027 10:00:00 GMT</pubDate>
+    <description>Sixers beat Milwaukee 113–101 to finish their road trip 4–1.</description>
+  </item>
   <item>
     <title>PPI 67.9, up 0.1. HIGH ANXIETY. Jan 1 official print</title>
     <link>https://phillypanic.com/prints/2027-01-01.html</link>
@@ -216,13 +223,6 @@
     <guid isPermaLink="false">ppi:2026-12-04 05:00 ET</guid>
     <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
     <description>The Flyers lost 3-2 to the Islanders for their third straight defeat and fourth loss in five games.</description>
-  </item>
-  <item>
-    <title>PPI 55.0, down 0.4. CONCERNED. Dec 3 official print</title>
-    <link>https://phillypanic.com/prints/2026-12-03.html</link>
-    <guid isPermaLink="false">ppi:2026-12-03 05:00 ET</guid>
-    <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
-    <description>The short-handed Sixers improved to 18-5 with a 119-103 win over Denver behind 26 points each from Tyrese Maxey and VJ Edgecombe.</description>
   </item>
   <item>
     <title>Research: Eagles: Buy, Sell or Hold?</title>
